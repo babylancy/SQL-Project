@@ -1,8 +1,12 @@
 # SQL-Project
-# 📊 SQL Customer Analytics Project – Online Retail Dataset
+#🛍️ SQL Customer Analytics Project – Online Retail Dataset
 
 This project explores **revenue**, **customer behaviour**, and **product performance** using SQL on the Online Retail dataset.  
-It demonstrates practical analytical skills such as data cleaning, transformation, segmentation, and summarisation using SQLite + DBeaver.
+It demonstrates practical analytical skills such as data cleaning, transformation, segmentation, and summarisation using SQLite.
+
+## 📦 Dataset Source
+This project uses the **Online Retail dataset** from the  
+UCI Machine Learning Repository (publicly available).
 
 The project is organised into clear modules:
 - **Data Cleaning**
@@ -50,21 +54,21 @@ After this step, the cleaned dataset becomes the foundation for all subsequent a
 - `Order value Ranking LOWEST.sql`  
 
 ### **Business questions answered**
-#### ✔ Which countries generate the most revenue?
+#### ❤️ Which countries generate the most revenue?
 Using:
 
 - `SUM(Quantity * UnitPrice)` grouped by `Country`
 
 Helps identify high-performing markets.
 
-#### ✔ Which products drive the most revenue?
+#### ❤️ Which products drive the most revenue?
 Ranks all products based on total revenue contribution.
 
-#### ✔ What are the highest-value orders?
+#### ❤️ What are the highest-value orders?
 (`Order value Ranking HIGHEST.sql`)  
 Lists top invoices based on order value.
 
-#### ✔ What are the lowest-value orders?
+#### ❤️ What are the lowest-value orders?
 (`Order value Ranking LOWEST.sql`)  
 Useful for identifying micro-orders or low-spend behaviour.
 
@@ -81,13 +85,13 @@ These four scripts combined provide a full view of revenue composition—from ge
 - `Average spent per Customer.sql`
 
 ### **Business questions answered**
-#### ✔ Who are the highest-value customers?
+#### ❤️ Who are the highest-value customers?
 Using lifetime revenue per customer.
 
-#### ✔ How many customers return and purchase again?
+#### ❤️ How many customers return and purchase again?
 Counts distinct invoices per customer and filters for repeat buyers.
 
-#### ✔ What is the average amount spent per customer?
+#### ❤️ What is the average amount spent per customer?
 Computes the average lifetime value across all customers.
 
 This section helps understand loyalty, spending behaviour, and customer segmentation potential.
@@ -103,13 +107,13 @@ This section helps understand loyalty, spending behaviour, and customer segmenta
 - `Product popularity.sql`
 
 ### **Business questions answered**
-#### ✔ Which products sell the most units?
+#### ❤️ Which products sell the most units?
 Helps identify high-movement inventory.
 
-#### ✔ What is the typical selling price of each product?
+#### ❤️ What is the typical selling price of each product?
 Provides insights into pricing tiers and product positioning.
 
-#### ✔ Which products are purchased by the most customers?
+#### ❤️ Which products are purchased by the most customers?
 Counts unique customers per product, showing which items have broad appeal.
 
 These analyses offer a well-rounded view of product performance across volume, pricing, and reach.
